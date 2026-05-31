@@ -1,0 +1,1 @@
+# akan di isi sistem uang asli yang terhubung ke penyempurnaan
